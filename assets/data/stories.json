@@ -1,0 +1,172 @@
+{
+  "app_info": {
+    "title": "Premchand Stories",
+    "subtitle": "Literary Classics 📖",
+    "greeting": "Namaste",
+    "author": "Munshi Premchand"
+  },
+  "today_reading": [
+    "Complete Godaan - Chapter 15",
+    "Listen to Kafan audiobook"
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Novels",
+      "icon": "📖",
+      "count": 3,
+      "colors": ["0xFFF97316", "0xFFEF4444"]
+    },
+    {
+      "id": 2,
+      "name": "Short Stories",
+      "icon": "📚",
+      "count": 3,
+      "colors": ["0xFF3B82F6", "0xFF9333EA"]
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "title": "Godaan",
+      "pages": 120,
+      "completed": 85,
+      "colors": ["0xFFFF6B35", "0xFFF7931E"],
+      "icon": "📚",
+      "duration": "4:30",
+      "genre": "Novel",
+      "language": "Hindi",
+      "meaning": "Epic tale of rural India",
+      "description": "Godaan is Premchand's masterpiece about the life of Hori, a poor farmer.",
+      "chapters": [
+        {
+          "number": 9,
+          "title": "Chapter 9",
+          "lastRead": "2h ago",
+          "preview": "घोरे विषम विपदा के अवसर पर अपनी प्रतिभा दिखाना आसान है..."
+        },
+        {
+          "number": 1,
+          "title": "Chapter 1",
+          "lastRead": "Start from beginning",
+          "preview": "होरी अपनी ढलती उमर में भी खेती-बाड़ी में लगा रहता है..."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Kafan",
+      "pages": 15,
+      "completed": 10,
+      "colors": ["0xFF3B82F6", "0xFF6366F1", "0xFF9333EA"],
+      "icon": "📖",
+      "duration": "25 min",
+      "genre": "Short Story",
+      "language": "Hindi",
+      "meaning": "Social commentary masterpiece",
+      "description": "A powerful story about poverty and human relationships.",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Part 1",
+          "lastRead": "Yesterday",
+          "preview": "जाड़े की रात। एक छोटी-सी झोंपड़ी में बाप-बेटे दोनों बैठे हुए थे..."
+        },
+        {
+          "number": 2,
+          "title": "Part 2",
+          "lastRead": "Yesterday",
+          "preview": "जाड़े की रात। एक छोटी-सी झोंपड़ी में बाप-बेटे दोनों बैठे हुए थे..."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Nirmala",
+      "pages": 80,
+      "completed": 45,
+      "colors": ["0xFFEC4899", "0xFFF43F5E"],
+      "icon": "💝",
+      "duration": "3:15",
+      "genre": "Novel",
+      "language": "Hindi",
+      "meaning": "Tale of sacrifice and love",
+      "description": "Story of a young girl married to an older man.",
+      "chapters": [
+        {
+          "number": 5,
+          "title": "Chapter 5",
+          "lastRead": "3 days ago",
+          "preview": "निर्मला की शादी एक ऐसे व्यक्ति से हुई जो उसके पिता की उम्र का था..."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Idgah",
+      "pages": 12,
+      "completed": 0,
+      "colors": ["0xFF06B6D4", "0xFF2563EB"],
+      "icon": "🌙",
+      "duration": "20 min",
+      "genre": "Short Story",
+      "language": "Hindi",
+      "meaning": "Innocent childhood story",
+      "description": "A heartwarming tale of a young boy during Eid festival.",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Beginning",
+          "lastRead": "Not started",
+          "preview": "ईद का दिन है। गाँव में कितनी हलचल है..."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Shatranj Ke Khiladi",
+      "pages": 25,
+      "completed": 25,
+      "colors": ["0xFFEAB308", "0xFFF97316"],
+      "icon": "♟️",
+      "duration": "45 min",
+      "genre": "Short Story",
+      "language": "Hindi",
+      "meaning": "Historical satire",
+      "description": "A satirical tale set during the British rule in India.",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Complete",
+          "lastRead": "Finished",
+          "preview": "लखनऊ में दो रईस रहते थे - मिर्जा सज्जाद अली और मीर रोशन अली..."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Gaban",
+      "pages": 95,
+      "completed": 30,
+      "colors": ["0xFFFB7185", "0xFFDB2777"],
+      "icon": "💍",
+      "duration": "3:45",
+      "genre": "Novel",
+      "language": "Hindi",
+      "meaning": "Story of greed and redemption",
+      "description": "A novel about materialism and its consequences.",
+      "chapters": [
+        {
+          "number": 3,
+          "title": "Chapter 3",
+          "lastRead": "1 week ago",
+          "preview": "रामनाथ ने अपनी पत्नी को खुश करने के लिए गहने खरीदे..."
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "listening_time_today": "3.5h",
+    "days_streak": 15
+  }
+}

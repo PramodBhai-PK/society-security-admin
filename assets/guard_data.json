@@ -1,0 +1,141 @@
+{
+  "user": {
+    "name": "Ramesh Kumar",
+    "position": "Security Guard",
+    "location": "Main Gate",
+    "mobile": "9876543299",
+    "email": "ramesh.guard@example.com",
+    "profileImage": "https://randomuser.me/api/portraits/men/45.jpg",
+    "employeeId": "EMP0042",
+    "shift": "Morning (6AM - 2PM)"
+  },
+  "passes": [
+    {
+      "id": "GP-20250115-1234",
+      "visitorName": "Amit Sharma",
+      "mobile": "9876543210",
+      "purpose": "Guest",
+      "vehicle": "DL-01-AB-1234",
+      "flat": "A-501",
+      "residentName": "Rajesh Kumar",
+      "date": "15 Jan 2025",
+      "entryTime": "10:00 AM",
+      "exitTime": "2:00 PM",
+      "status": "checked-in",
+      "actualEntry": "10:15 AM",
+      "duration": "3h 20m"
+    },
+    {
+      "id": "GP-20250115-5678",
+      "visitorName": "Priya Singh",
+      "mobile": "9876543211",
+      "purpose": "Delivery",
+      "vehicle": "DL-02-CD-5678",
+      "flat": "B-302",
+      "residentName": "Sanjay Verma",
+      "date": "15 Jan 2025",
+      "entryTime": "3:00 PM",
+      "exitTime": "5:00 PM",
+      "status": "pending"
+    },
+    {
+      "id": "GP-20250115-3456",
+      "visitorName": "Neha Gupta",
+      "mobile": "9876543213",
+      "purpose": "Guest",
+      "vehicle": "DL-04-GH-3456",
+      "flat": "C-101",
+      "residentName": "Anita Rao",
+      "date": "15 Jan 2025",
+      "entryTime": "1:00 PM",
+      "exitTime": "6:00 PM",
+      "status": "checked-in",
+      "actualEntry": "1:05 PM",
+      "duration": "2h 10m"
+    },
+    {
+      "id": "GP-20250114-7890",
+      "visitorName": "Vikram Singh",
+      "mobile": "9876543214",
+      "purpose": "Delivery",
+      "vehicle": "DL-05-IJ-7890",
+      "flat": "D-205",
+      "residentName": "Meera Patel",
+      "date": "14 Jan 2025",
+      "entryTime": "11:30 AM",
+      "exitTime": "12:30 PM",
+      "status": "checked-out",
+      "actualEntry": "11:35 AM",
+      "actualExit": "12:20 PM",
+      "duration": "45m"
+    },
+    {
+      "id": "GP-20250114-2468",
+      "visitorName": "Suresh Reddy",
+      "mobile": "9876543215",
+      "purpose": "Service Provider",
+      "vehicle": "DL-06-KL-2468",
+      "flat": "E-403",
+      "residentName": "Rohit Sharma",
+      "date": "14 Jan 2025",
+      "entryTime": "9:00 AM",
+      "exitTime": "1:00 PM",
+      "status": "checked-out",
+      "actualEntry": "9:05 AM",
+      "actualExit": "12:55 PM",
+      "duration": "3h 50m"
+    }
+  ],
+  "logs": [
+    {
+      "id": "L001",
+      "passId": "GP-20250115-1234",
+      "visitorName": "Amit Sharma",
+      "action": "Check-in",
+      "time": "10:15 AM",
+      "date": "15 Jan 2025",
+      "guard": "Ramesh Kumar",
+      "notes": "Visitor verified with ID card"
+    },
+    {
+      "id": "L002",
+      "passId": "GP-20250115-3456",
+      "visitorName": "Neha Gupta",
+      "action": "Check-in",
+      "time": "1:05 PM",
+      "date": "15 Jan 2025",
+      "guard": "Ramesh Kumar",
+      "notes": "Visitor arrived with resident"
+    },
+    {
+      "id": "L003",
+      "passId": "GP-20250114-7890",
+      "visitorName": "Vikram Singh",
+      "action": "Check-out",
+      "time": "12:20 PM",
+      "date": "14 Jan 2025",
+      "guard": "Ramesh Kumar",
+      "notes": "Delivery completed successfully"
+    },
+    {
+      "id": "L004",
+      "passId": "GP-20250114-2468",
+      "visitorName": "Suresh Reddy",
+      "action": "Check-out",
+      "time": "12:55 PM",
+      "date": "14 Jan 2025",
+      "guard": "Ramesh Kumar",
+      "notes": "Service work completed"
+    },
+    {
+      "id": "L005",
+      "passId": "GP-20250114-1357",
+      "visitorName": "Anjali Nair",
+      "action": "Check-in",
+      "time": "3:30 PM",
+      "date": "14 Jan 2025",
+      "guard": "Ramesh Kumar",
+      "notes": "Guest for birthday party"
+    }
+  ]
+}

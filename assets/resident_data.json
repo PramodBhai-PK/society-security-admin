@@ -1,0 +1,125 @@
+{
+  "user": {
+    "name": "Rajesh Kumar",
+    "flat": "A-501",
+    "mobile": "9876543200",
+    "email": "rajesh.kumar@example.com",
+    "profileImage": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  "passes": [
+    {
+      "id": "GP-20250115-1234",
+      "visitorName": "Amit Sharma",
+      "mobile": "9876543210",
+      "purpose": "Guest",
+      "vehicle": "DL-01-AB-1234",
+      "date": "15 Jan 2025",
+      "entryTime": "10:00 AM",
+      "exitTime": "2:00 PM",
+      "status": "checked-in",
+      "actualEntry": "10:15 AM",
+      "flat": "A-501"
+    },
+    {
+      "id": "GP-20250115-5678",
+      "visitorName": "Priya Singh",
+      "mobile": "9876543211",
+      "purpose": "Delivery",
+      "vehicle": "DL-02-CD-5678",
+      "date": "15 Jan 2025",
+      "entryTime": "3:00 PM",
+      "exitTime": "5:00 PM",
+      "status": "pending",
+      "flat": "A-501"
+    },
+    {
+      "id": "GP-20250114-9012",
+      "visitorName": "Rohit Kumar",
+      "mobile": "9876543212",
+      "purpose": "Service Provider",
+      "vehicle": "DL-03-EF-9012",
+      "date": "14 Jan 2025",
+      "entryTime": "11:00 AM",
+      "exitTime": "1:00 PM",
+      "status": "checked-out",
+      "actualEntry": "11:10 AM",
+      "actualExit": "12:45 PM",
+      "flat": "A-501"
+    },
+    {
+      "id": "GP-20250113-3456",
+      "visitorName": "Neha Gupta",
+      "mobile": "9876543213",
+      "purpose": "Guest",
+      "vehicle": "DL-04-GH-3456",
+      "date": "13 Jan 2025",
+      "entryTime": "2:00 PM",
+      "exitTime": "6:00 PM",
+      "status": "checked-out",
+      "actualEntry": "2:05 PM",
+      "actualExit": "5:50 PM",
+      "flat": "A-501"
+    },
+    {
+      "id": "GP-20250112-7890",
+      "visitorName": "Vikram Singh",
+      "mobile": "9876543214",
+      "purpose": "Delivery",
+      "vehicle": "DL-05-IJ-7890",
+      "date": "12 Jan 2025",
+      "entryTime": "11:30 AM",
+      "exitTime:": "12:30 PM",
+      "status": "checked-out",
+      "actualEntry": "11:35 AM",
+      "actualExit": "12:20 PM",
+      "flat": "A-501"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "A001",
+      "title": "Visitor Checked In",
+      "message": "Amit Sharma has checked in at 10:15 AM",
+      "time": "10:15 AM",
+      "date": "15 Jan 2025",
+      "read": false,
+      "type": "info"
+    },
+    {
+      "id": "A002",
+      "title": "Pass Expiring Soon",
+      "message": "Priya Singh's pass will expire in 30 minutes",
+      "time": "4:30 PM",
+      "date": "14 Jan 2025",
+      "read": true,
+      "type": "warning"
+    },
+    {
+      "id": "A003",
+      "title": "Visitor Checked Out",
+      "message": "Rohit Kumar has checked out at 12:45 PM",
+      "time": "12:45 PM",
+      "date": "14 Jan 2025",
+      "read": true,
+      "type": "success"
+    },
+    {
+      "id": "A004",
+      "title": "New Pass Created",
+      "message": "You have created a new pass for Neha Gupta",
+      "time": "1:00 PM",
+      "date": "13 Jan 2025",
+      "read": true,
+      "type": "info"
+    },
+    {
+      "id": "A005",
+      "title": "Pass Expired",
+      "message": "Vikram Singh's pass has expired",
+      "time": "12:30 PM",
+      "date": "12 Jan 2025",
+      "read": true,
+      "type": "error"
+    }
+  ]
+}
